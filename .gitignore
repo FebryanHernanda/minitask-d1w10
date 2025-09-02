@@ -1,0 +1,7 @@
+# Air temp build folder
+tmp
+
+
+# Air config (opsional, kalau tiap dev bikin sendiri)
+.air.conf
+.air.toml
